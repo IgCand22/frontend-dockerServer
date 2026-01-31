@@ -1,0 +1,29 @@
+*{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo{
+    margin: 10px 20px 10px 20px;
+}
+
+#conteiner-massagens{
+    margin: 20px 20px;
+}
+
+#list-massagens{
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#conteiner-clientes{
+    margin: 20px 20px;
+}
+
+#list-clientes{
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
